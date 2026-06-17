@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanika | Creative Portfolio & Tech Explorer</title>
+    <meta name="description" content="Sanika - 19-year-old Creative Web Developer and UI/UX designer portfolio website. Discover interactive skills, projects, and educational milestones.">
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-offset="100">
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Custom Cursor (Desktop Only) -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Background Blobs -->
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header / Glass Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-navbar py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+                <img src="logo.png" alt="Sanika Logo" class="brand-logo">
+                <span class="brand-text text-gradient">SANIKA</span>
+            </a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#journey">Journey</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <!-- Theme Toggle Switch -->
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <div class="theme-switch-wrapper">
+                            <label class="theme-switch" for="theme-toggle">
+                                <input type="checkbox" id="theme-toggle" />
+                                <div class="slider">
+                                    <i class="bi bi-sun-fill"></i>
+                                    <i class="bi bi-moon-fill"></i>
+                                </div>
+                            </label>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 hero-content text-start reveal">
+                    <span class="hero-tagline">19-Year-Old Tech Explorer</span>
+                    <h1 class="hero-title">Hi, I'm <span class="text-gradient">Sanika</span></h1>
+                    <h3 class="mb-4">
+                        I am a <span class="typed-text"></span><span class="cursor-typing">&nbsp;</span>
+                    </h3>
+                    <p class="lead text-secondary mb-5 col-xl-10">
+                        A passionate computer studies student and creative web developer. I focus on merging clean code logic with eye-catching aesthetics, translating complex ideas into interactive interfaces.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#projects" class="btn btn-premium">Explore Projects</a>
+                        <a href="#contact" class="btn btn-premium-outline">Get in Touch</a>
+                    </div>
+                    <div class="hero-social-links mt-5">
+                        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:sanika@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                    </div>
+                </div>
+                <!-- Profile Logo / Interactive Sphere Graphics -->
+                <div class="col-lg-5 text-center mt-5 mt-lg-0 reveal">
+                    <div class="logo-display-container">
+                        <div class="logo-glow-layer"></div>
+                        <div class="logo-spinning-ring"></div>
+                        <div class="logo-image-wrapper">
+                            <img src="logo.png" alt="Crystal Circuit Globe Logo" class="hero-logo-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="bg-secondary-theme">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Text Area -->
+                <div class="col-lg-6 reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="lead text-secondary mb-4">
+                        Hello! I'm Sanika, a 19-year-old developer based in Pune, India. I'm currently studying computer science and building websites that combine layout design, interactivity, and custom style rules.
+                    </p>
+                    <p class="text-secondary mb-4">
+                        My entry into the tech space began with curious modifications of web layouts, which quickly grew into writing responsive custom CSS sheets and modular JavaScript logic. I focus on developing clean, responsive interfaces that remain lightweight and high-performing.
+                    </p>
+                    <p class="text-secondary mb-5">
+                        I enjoy creating custom SVG graphics, exploring modern dark themes, building web layouts with Bootstrap, and constant learning in the coding ecosystem.
+                    </p>
+                </div>
+                <!-- Interactive Grid Cards (Quick Stats) -->
+                <div class="col-lg-6 mt-5 mt-lg-0 reveal">
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="glass-card info-badge">
+                                <i class="bi bi-stars"></i>
+                                <h4>19</h4>
+                                <p>Years Young</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="glass-card info-badge">
+                                <i class="bi bi-code-slash"></i>
+                                <h4>2+ Years</h4>
+                                <p>Coding & Learning</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="glass-card info-badge">
+                                <i class="bi bi-rocket-takeoff-fill"></i>
+                                <h4>15+</h4>
+                                <p>Concept Projects</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="glass-card info-badge">
+                                <i class="bi bi-heart-pulse-fill"></i>
+                                <h4>100%</h4>
+                                <p>Curiosity & Energy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container text-center">
+            <h2 class="section-title reveal">My Skillset</h2>
+            <p class="text-secondary mb-5 col-md-8 mx-auto reveal">
+                Here are the core programming, styling, and design tools I work with. I strive to learn new libraries and optimize existing methods.
+            </p>
+            <div class="row g-4 justify-content-center">
+                <!-- Frontend Development -->
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="glass-card skill-card text-start">
+                        <div class="skill-header">
+                            <div class="skill-icon">
+                                <i class="bi bi-window-sidebar"></i>
+                            </div>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <p class="text-secondary mb-4">Building standard-compliant, accessible DOM structures with responsive custom stylesheets.</p>
+                        <div class="skill-list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript (ES6)</span>
+                            <span class="skill-tag">Bootstrap 5</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">CSS Grid & Flexbox</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Design & Prototyping -->
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="glass-card skill-card text-start">
+                        <div class="skill-header">
+                            <div class="skill-icon icon-cyan">
+                                <i class="bi bi-palette-fill"></i>
+                            </div>
+                            <h3>UI/UX & Graphics</h3>
+                        </div>
+                        <p class="text-secondary mb-4">Designing vector systems, selecting clean palettes, and sketching high-fidelity prototypes.</p>
+                        <div class="skill-list">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Wireframing</span>
+                            <span class="skill-tag">Vector SVGs</span>
+                            <span class="skill-tag">Color Systems</span>
+                            <span class="skill-tag">Aesthetic Layouts</span>
+                            <span class="skill-tag">Typography</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Developer Tools -->
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="glass-card skill-card text-start">
+                        <div class="skill-header">
+                            <div class="skill-icon icon-rose">
+                                <i class="bi bi-terminal-fill"></i>
+                            </div>
+                            <h3>Tools & Systems</h3>
+                        </div>
+                        <p class="text-secondary mb-4">Utilizing command utilities, version control systems, and deployment flows to share code.</p>
+                        <div class="skill-list">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Chrome DevTools</span>
+                            <span class="skill-tag">Command Line</span>
+                            <span class="skill-tag">Static Hosting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-secondary-theme">
+        <div class="container text-center">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <p class="text-secondary mb-5 col-md-8 mx-auto reveal">
+                A selection of design and web layout concepts I've created. Filter by categories to explore different structures.
+            </p>
+
+            <!-- Filter Buttons -->
+            <div class="filter-btn-group justify-content-center reveal">
+                <button class="btn-filter active" data-filter="all">All Projects</button>
+                <button class="btn-filter" data-filter="web-dev">Web Dev</button>
+                <button class="btn-filter" data-filter="ui-ux">UI/UX Design</button>
+                <button class="btn-filter" data-filter="creative">Creative</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="row g-4 mt-2">
+                <!-- Project 1: Web Dev -->
+                <div class="col-lg-4 col-md-6 project-item reveal" data-category="web-dev">
+                    <div class="glass-card project-card text-start">
+                        <div class="project-img-wrapper">
+                            <!-- SVG Thumbnail 1 -->
+                            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#121829" />
+                                <defs>
+                                    <linearGradient id="gradient-teal-cyan" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#06b6d4" />
+                                        <stop offset="100%" stop-color="#00f2fe" />
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="200" cy="100" r="40" fill="url(#gradient-teal-cyan)" opacity="0.8" />
+                                <path d="M 50,150 L 350,150" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M 80,120 L 120,80 L 160,120" stroke="url(#gradient-teal-cyan)" stroke-width="4" stroke-linecap="round" fill="none"/>
+                                <path d="M 240,110 L 280,70 L 320,130" stroke="#00f2fe" stroke-width="4" stroke-linecap="round" fill="none"/>
+                                <text x="20" y="30" fill="#94a3b8" font-family="monospace" font-size="12">dashboard_v2.html</text>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                    <a href="#" aria-label="Demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Nebula Dashboard</h3>
+                            <p class="project-desc">A dark-themed data analytics visualizer dashboard featuring animated grid tiles and clean performance tables.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML5</span>
+                                <span class="project-tag">Bootstrap 5</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: UI/UX -->
+                <div class="col-lg-4 col-md-6 project-item reveal" data-category="ui-ux">
+                    <div class="glass-card project-card text-start">
+                        <div class="project-img-wrapper">
+                            <!-- SVG Thumbnail 2 -->
+                            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#0a0f1d" />
+                                <rect x="50" y="40" width="120" height="120" rx="15" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                                <circle cx="110" cy="85" r="25" fill="#6366f1" opacity="0.6"/>
+                                <rect x="210" y="40" width="140" height="45" rx="8" fill="rgba(0, 242, 254, 0.1)" stroke="#00f2fe" stroke-width="1.5"/>
+                                <rect x="210" y="100" width="140" height="60" rx="8" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                                <text x="220" y="65" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="bold">Glassmorphism UI</text>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://figma.com" target="_blank" aria-label="Figma"><i class="bi bi-figma"></i></a>
+                                    <a href="#" aria-label="Link"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Aether UI Kit</h3>
+                            <p class="project-desc">A comprehensive Figma component design set optimized for glassmorphic interfaces and neon light branding.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Figma</span>
+                                <span class="project-tag">UI/UX</span>
+                                <span class="project-tag">Wireframing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Creative -->
+                <div class="col-lg-4 col-md-6 project-item reveal" data-category="creative">
+                    <div class="glass-card project-card text-start">
+                        <div class="project-img-wrapper">
+                            <!-- SVG Thumbnail 3 -->
+                            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#130f22" />
+                                <circle cx="200" cy="100" r="60" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="10, 10"/>
+                                <polygon points="190,80 225,100 190,120" fill="#f43f5e"/>
+                                <rect x="80" y="170" width="240" height="6" rx="3" fill="#1e1b4b"/>
+                                <rect x="80" y="170" width="130" height="6" rx="3" fill="#f43f5e"/>
+                                <circle cx="210" cy="173" r="5" fill="#ffffff"/>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                    <a href="#" aria-label="Demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Nova Audio Player</h3>
+                            <p class="project-desc">An interactive audio utility built for modern web browsers featuring glowing equalizer waves and responsive tracks.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML5</span>
+                                <span class="project-tag">CSS3</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Web Dev -->
+                <div class="col-lg-4 col-md-6 project-item reveal" data-category="web-dev">
+                    <div class="glass-card project-card text-start">
+                        <div class="project-img-wrapper">
+                            <!-- SVG Thumbnail 4 -->
+                            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#090d16" />
+                                <rect x="30" y="30" width="100" height="130" rx="8" fill="#111827" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                                <rect x="150" y="30" width="100" height="130" rx="8" fill="#111827" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                                <rect x="270" y="30" width="100" height="130" rx="8" fill="#111827" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                                <line x1="45" y1="60" x2="115" y2="60" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="165" y1="80" x2="235" y2="80" stroke="#06b6d4" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="285" y1="100" x2="355" y2="100" stroke="#f43f5e" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                    <a href="#" aria-label="Demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Chronos Tasker</h3>
+                            <p class="project-desc">A Kanban boards visual manager for tasks. Features drag-and-drop simulated layout updates and status filtering.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">Bootstrap 5</span>
+                                <span class="project-tag">CSS Grid</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Creative -->
+                <div class="col-lg-4 col-md-6 project-item reveal" data-category="creative">
+                    <div class="glass-card project-card text-start">
+                        <div class="project-img-wrapper">
+                            <!-- SVG Thumbnail 5 -->
+                            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#1a0b2e" />
+                                <path d="M 0,160 L 100,100 L 200,140 L 300,70 L 400,110 L 400,200 L 0,200 Z" fill="rgba(99, 102, 241, 0.15)"/>
+                                <path d="M 0,160 L 100,100 L 200,140 L 300,70 L 400,110" fill="none" stroke="#6366f1" stroke-width="3"/>
+                                <circle cx="300" cy="70" r="6" fill="#06b6d4" stroke="#ffffff" stroke-width="2"/>
+                                <text x="290" y="50" fill="#f8fafc" font-family="monospace" font-size="12">synth_mode</text>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                                    <a href="#" aria-label="Demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Synthwave Portfolio</h3>
+                            <p class="project-desc">A retro-inspired cyberpunk layout featuring grid visualizers, neon custom buttons, and dynamic background glow effects.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML5</span>
+                                <span class="project-tag">CSS Keyframes</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: UI/UX -->
+                <div class="col-lg-4 col-md-6 project-item reveal" data-category="ui-ux">
+                    <div class="glass-card project-card text-start">
+                        <div class="project-img-wrapper">
+                            <!-- SVG Thumbnail 6 -->
+                            <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#070c16" />
+                                <rect x="140" y="20" width="120" height="160" rx="10" fill="#111827" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+                                <circle cx="200" cy="50" r="16" fill="url(#gradient-teal-cyan)" opacity="0.7"/>
+                                <rect x="160" y="90" width="80" height="8" rx="2" fill="rgba(255,255,255,0.1)"/>
+                                <rect x="160" y="110" width="80" height="8" rx="2" fill="rgba(255,255,255,0.1)"/>
+                                <rect x="160" y="138" width="80" height="20" rx="4" fill="#06b6d4" opacity="0.8"/>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://figma.com" target="_blank" aria-label="Figma"><i class="bi bi-figma"></i></a>
+                                    <a href="#" aria-label="Link"><i class="bi bi-box-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Prism Mobile App</h3>
+                            <p class="project-desc">A high-fidelity mobile application prototype designed for visual finance tracking, focusing on user ease and contrast panels.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Figma Design</span>
+                                <span class="project-tag">UI/UX</span>
+                                <span class="project-tag">Mobile Layout</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education / Journey Timeline Section -->
+    <section id="journey">
+        <div class="container">
+            <h2 class="section-title text-start reveal mb-5">My Journey</h2>
+            <div class="row">
+                <div class="col-lg-8 reveal">
+                    <div class="timeline">
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024 - Present</div>
+                            <h3 class="timeline-title">Undergraduate Computer Studies</h3>
+                            <div class="timeline-institution">University of Tech Science</div>
+                            <p class="timeline-desc">
+                                Enrolled in undergraduate studies focusing on programming paradigms, web systems, data architectures, and basic computational models.
+                            </p>
+                        </div>
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2024 - Active</div>
+                            <h3 class="timeline-title">Self-Taught Development & Prototyping</h3>
+                            <div class="timeline-institution">Online Ecosystems & Repositories</div>
+                            <p class="timeline-desc">
+                                Studying layout spacing, building responsive style sheets, writing vanilla scripts, studying Git structures, and deploying static sites.
+                            </p>
+                        </div>
+                        <!-- Timeline Item 3 -->
+                        <div class="timeline-item">
+                            <div class="timeline-date">2022 - 2024</div>
+                            <h3 class="timeline-title">High School Education (CS Track)</h3>
+                            <div class="timeline-institution">Junior College of Science</div>
+                            <p class="timeline-desc">
+                                Finished higher secondary school with coursework specializing in mathematical concepts, logical deductions, and introductory coding tracks.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mini side stats or highlight card -->
+                <div class="col-lg-4 mt-5 mt-lg-0 reveal">
+                    <div class="glass-card p-4 text-center">
+                        <i class="bi bi-mortarboard-fill text-gradient fs-1 d-block mb-3"></i>
+                        <h4 class="mb-3">Certificates & Milestones</h4>
+                        <ul class="list-unstyled text-start text-secondary mb-0">
+                            <li class="mb-3"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Responsive Web Design Certification</li>
+                            <li class="mb-3"><i class="bi bi-check-circle-fill text-gradient me-2"></i> JavaScript Algorithms & Structures</li>
+                            <li class="mb-3"><i class="bi bi-check-circle-fill text-gradient me-2"></i> UI/UX Vector Prototyping Workshop</li>
+                            <li><i class="bi bi-check-circle-fill text-gradient me-2"></i> Open Source Repository Explorer</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-secondary-theme">
+        <div class="container">
+            <h2 class="section-title text-start reveal mb-5">Let's Connect</h2>
+            <div class="row g-5">
+                <!-- Info cards & Social connection links -->
+                <div class="col-lg-5 reveal">
+                    <p class="lead text-secondary mb-5">
+                        Have an idea, want to talk design, or want to collaborate on a front-end interface? Send me a message using the form, or reach out directly!
+                    </p>
+                    <!-- Info Card 1 -->
+                    <div class="glass-card p-4 d-flex align-items-center mb-4">
+                        <div class="skill-icon m-0 me-3">
+                            <i class="bi bi-envelope-fill"></i>
+                        </div>
+                        <div>
+                            <h4 class="m-0 fs-5">Email</h4>
+                            <a href="mailto:sanika@example.com" class="text-secondary text-decoration-none">sanika@example.com</a>
+                        </div>
+                    </div>
+                    <!-- Info Card 2 -->
+                    <div class="glass-card p-4 d-flex align-items-center mb-4">
+                        <div class="skill-icon m-0 me-3 icon-cyan">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+                        <div>
+                            <h4 class="m-0 fs-5">Location</h4>
+                            <p class="m-0 text-secondary">Pune, India / Available Remotely</p>
+                        </div>
+                    </div>
+                    <!-- Info Card 3 / Status -->
+                    <div class="glass-card p-4 d-flex align-items-center">
+                        <div class="skill-icon m-0 me-3 icon-green">
+                            <i class="bi bi-circle-fill" style="font-size: 0.8rem; animation: pulse-glow 2s infinite;"></i>
+                        </div>
+                        <div>
+                            <h4 class="m-0 fs-5">Current Status</h4>
+                            <p class="m-0 text-secondary">Looking for internships & freelance roles</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Glass Contact Form -->
+                <div class="col-lg-7 reveal">
+                    <div class="glass-card p-5">
+                        <form id="contactForm">
+                            <div class="form-group-custom">
+                                <label for="formName" class="form-label text-secondary fs-6 mb-2">Your Name</label>
+                                <input type="text" class="form-control-custom" id="formName" placeholder="e.g. John Doe" required>
+                            </div>
+                            <div class="form-group-custom">
+                                <label for="formEmail" class="form-label text-secondary fs-6 mb-2">Email Address</label>
+                                <input type="email" class="form-control-custom" id="formEmail" placeholder="e.g. john@example.com" required>
+                            </div>
+                            <div class="form-group-custom">
+                                <label for="formMessage" class="form-label text-secondary fs-6 mb-2">Message</label>
+                                <textarea class="form-control-custom" id="formMessage" rows="5" placeholder="Write your message details..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-premium w-100">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top border-secondary-theme">
+        <div class="container text-center">
+            <p class="m-0 text-secondary fs-6">
+                &copy; 2026 Sanika. Built with <i class="bi bi-heart-fill text-danger"></i> using HTML, Custom CSS, JS, and Bootstrap.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Popup Container -->
+    <div class="toast-container">
+        <div id="successToast" class="premium-toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <i class="bi bi-check-circle-fill toast-icon"></i>
+            <div>
+                <strong class="d-block">Message Sent Successfully!</strong>
+                <span id="toastMessage" class="text-secondary fs-6">Thank you for reaching out.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 Bundle JS (Includes Popper.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
